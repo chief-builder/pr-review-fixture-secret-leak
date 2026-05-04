@@ -1,0 +1,15 @@
+{
+  "name": "pr-review-fixture-secret-leak",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "openai": "^4.60.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
